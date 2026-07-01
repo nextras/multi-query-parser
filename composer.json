@@ -24,7 +24,7 @@
 	},
 	"require-dev": {
 		"nette/tester": "^2.6",
-		"phpstan/phpstan": "2.2.1",
+		"phpstan/phpstan": "2.2.3",
 		"phpstan/extension-installer": "1.4.3",
 		"phpstan/phpstan-strict-rules": "2.0.11"
 	},
